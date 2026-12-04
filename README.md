@@ -1,0 +1,2 @@
+# NEXVOR-OS
+optimized os 
